@@ -1,25 +1,29 @@
 # HANDOFF — infigo-hacks
 
-**Updated:** 2026-11-25 15:30 CST · **Branch:** `docs/closeout-2026-11-25-badge` (off `main` b59e422, after PR #12 merged) · repo is PUBLIC
-**State:** committed; push + PR waiting on owner OK · memory updated
+**Updated:** 2026-12-03 14:10 CST · **Branch:** `docs/closeout-2026-12-03-lookbook` (off `main` 44c9d28, after PR #14 merged) · repo is PUBLIC
+**State:** closeout committed; push + PR pending owner OK · memory updated
 
 ## Next steps
-1. **Send the name-badge customer the Flex product note.** The CSV column is now **Matchup** (type the whole line, e.g. "Big 12 Championship"). Point them to the product's sample CSV download, which was verified. Memory `big-ticket-name-badge-flex.md`.
-2. Review and merge the closeout PR for `docs/closeout-2026-11-25-badge` (ROADMAP entry, new docs-library note, this handoff). Only the owner merges.
+1. **Check the lookbook output PDF.** On the test product (Min Pages below 8), delete LOOK 3, add to basket, and download the print PDF. Confirm it has 7 pages and LOOK 3 is gone. Test MEX: `Downloads/Lookbook-PageRemoval-Test_v-02.mex`.
+2. Reply to the lookbook customer: yes, stores can remove pages before ordering. Raise saddle-stitch multiples of 4 and whether price drops per page.
+3. Review and merge the closeout PR for `docs/closeout-2026-12-03-lookbook` (ROADMAP entry, this handoff). Only the owner merges.
+
+## Open loops
+- [ ] Lookbook: decide binding (pad to a multiple of 4 in prepress, or tell stores to remove looks in sets) and per-page pricing before the real product is built — memory `lookbook-page-removal.md`
+- [ ] Send the name-badge customer the Flex product note (CSV column **Matchup**, sample-CSV download verified) (carried 2x) — memory `big-ticket-name-badge-flex.md`
 
 ## Gotchas
-- Public repo. Before every commit, grep the staged diff for personal names, shop name, client names, storefront URLs, order/job ids, `G:\` / `C:\Users` paths, and `hack_*` memory references. Memory `infigo-hacks-repo-is-public.md` has the full list.
-- A CSV field that mixes `[#Column#]` with literal words prints those words on every record. The customer can't remove them. Fix with a new product that uses one free-text placeholder. Write-up: `docs-library/04-megaedit/static-text-beside-csv-placeholder.md`.
-- The badge venue is still baked into background_1/2.pdf. Strip it and add Venue/City columns only if an event at another venue comes up.
-- `python -I` hides the user site-packages where PyMuPDF lives; use `-P`, or run plain `py`, for trusted local files.
+- Public repo. Before every commit, grep the staged diff for personal names, shop name, client names, storefront URLs, order/job ids, `G:\` / `C:\Users` paths. Memory `infigo-hacks-repo-is-public.md`.
+- MegaEdit page delete is controlled by admin Product Properties → Min Pages, not the MEX. A MEX import does not set it.
+- `Downloads/Lookbook-PageRemoval-Test_v-01.mex` is superseded (missing "Page X of 8" line). Delete it by hand.
 - `*.pdf` and `*.mex` are blanket-ignored. Commit author must be the GitHub noreply address.
 
 ## Pointers
-- Memory: `big-ticket-name-badge-flex.md`, `infigo-hacks-repo-is-public.md`
+- `docs-library/04-megaedit/megaedit-customer-page-deletion.md`
+- Memory: `lookbook-page-removal.md`, `infigo-hacks-repo-is-public.md`
 - `ROADMAP.md` (public): Now / Next / Later
-- `docs-library/04-megaedit/static-text-beside-csv-placeholder.md`
 
 ## Log
-- 2026-11-25 15:40 — Owner closed the multi-location business card loop (carried 4x). v3 stands as the release candidate; reopen only if the customer sends corrected art.
-- 2026-11-25 15:30 — Name badge made event-agnostic: a new Flex product with a free-text `[#Matchup#]` column replaces the hard-coded "vs. <home team>". The old product is untouched, so reorders still work. Import-verified from the site PDF; the product's sample-CSV download shows the new header.
-- 2026-11-25 13:40 — Event flyer v-04: one product with a 4/8-slot layout dropdown, shared slot-1–4 inputs, and taglines that wrap to 2 lines (customer complaint). Import-verified from the site PDF: the art swaps on both pages and every baseline sits within 0.1 pt. First live confirmation of a generated Show/Hide rule. Sent to the customer; closed unless they reply.
+- 2026-12-03 14:10 — Lookbook page removal: generated an 8-page test MEX (`mexgen new`), found that customer delete needs Min Pages below the page count, owner verified live. Doc note merged (PR #14).
+- 2026-11-25 15:40 — Owner closed the multi-location business card loop (carried 4x). v3 stands as the release candidate.
+- 2026-11-25 15:30 — Name badge made event-agnostic: new Flex product with a free-text `[#Matchup#]` column. Import-verified from the site PDF.
