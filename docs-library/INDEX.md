@@ -59,6 +59,7 @@ See `_FORMAT.md` for the per-doc file format.
 
 ### MegaEdit editor + scripts
 - `04-megaedit/megaedit-overview.md`
+- `04-megaedit/megaedit-customer-page-deletion.md`
 - `04-megaedit/megaedit-scripts-config.md`
 - `04-megaedit/megaedit-sync-inputs-to-attributes.md`
 - `01-official-infigo/megaedit-editor-interface.md`

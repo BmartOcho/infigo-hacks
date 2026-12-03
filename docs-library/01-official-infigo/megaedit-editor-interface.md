@@ -20,7 +20,7 @@ Walks through the MegaEdit editor UI from a customer/admin perspective. Covers B
 - Left-side tabs (default state):
   - **Fields** — add Image fields and Text fields (admin-only or customer-facing, configurable)
   - **Images** — upload + manage image GALLERIES (drag & drop from gallery to canvas; can replace into existing image placeholder frames)
-  - **Pages** — add new pages (limited by product config), switch between pages
+  - **Pages** — add new pages (limited by product config), switch between pages. Customer page **delete** only appears while the count is above Product Properties → Min Pages (see [[megaedit-customer-page-deletion]])
   - **Tools** — empty by default, populated via configuration
 - Bottom-left: Collapse menu button (gives more canvas room) + Preview button (if enabled) + Add to Basket.
 - Admin Product Options section in Menu = admin-only configuration controls.
