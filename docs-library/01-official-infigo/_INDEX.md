@@ -85,6 +85,7 @@ Grouped by topic. One-line hook per doc.
 - [Infigo Release Notes – January 2026](infigo-release-notes-2026-01.md) — `release-notes, pricing-script, tier-pricing, delivery-date` — Pricing scripts recalculate tier tables per attribute; Production Offset attribute; curated Sort-by; Direct Response MIS; TaxJar nexus; Accept.Blue.
 - [Product-page 'Cannot use the form value for attributes' Setup log](product-page-attribute-combination-setup-log.md) — `logs, product-attributes, attribute-combinations, crawler` — Setup-level diagnostic from the attribute-combination AJAX lookup; first hit was the Meta crawler (meta-externalagent, 57.141.x.x); textbox attributes never match combinations.
 - [Cart 500 + 'Selected quantity is not available' from unpublished products](cart-unpublished-product-500-quantity-error.md) — `cart, unpublished-product, 500, quantity, add-to-cart` — Unpublished products left in customer carts 500 the cart and surface as a misleading quantity error on add-to-cart; triage by impersonating and opening /cart.
+- [Product-page download button: File element opens in a new tab](content-template-file-element-download.md) — `content-templates, builder-platform, file-element, getfile, openPreviewMode` — Builder (Platform) File element links `GetFile?...openPreviewMode=True` → `Content-Disposition: inline` (new tab); `False` → `attachment` (real download). Not a browser setting. GetFile is public with no login.
 
 ## Coverage gaps / known issues
 
