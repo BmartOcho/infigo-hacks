@@ -1,6 +1,6 @@
 # Infigo Docs Library — Master Index
 
-124 harvested docs organized by category. Per-folder `_INDEX.md` files have the full list; this file is the entry point with cross-cutting topic pointers and a "start here" shortlist.
+124 harvested docs + a 34-file generated API reference (`08-infigo-api/`) organized by category. Per-folder `_INDEX.md` files have the full list; this file is the entry point with cross-cutting topic pointers and a "start here" shortlist.
 
 See `_FORMAT.md` for the per-doc file format.
 
@@ -15,8 +15,19 @@ See `_FORMAT.md` for the per-doc file format.
 | [`05-community/`](05-community/_INDEX.md) | 16 | PrintPlanet, Capterra, GitHub type defs, podcasts, YouTube |
 | [`06-third-party/`](06-third-party/_INDEX.md) | 21 | Partner blogs, trade press, case studies, competitor comparisons |
 | [`07-invent/`](07-invent/_INDEX.md) | 10 | Invent InDesign plugin — install, Setup tab, Variable Logic, exporting, FAQ |
+| [`08-infigo-api/`](08-infigo-api/_INDEX.md) | 34 | Infigo REST API — generated from the public OpenAPI 3.0 spec: 32 per-area endpoint docs, all 218 schemas, auth/rate limits, raw `infigo-openapi.yaml` |
 
 ## Start here — highest-relevance docs by topic
+
+### Building apps against the Infigo REST API
+- `08-infigo-api/_INDEX.md` — entry point; endpoints grouped by workflow
+- `08-infigo-api/infigo-api-auth-and-rate-limits.md` — Basic auth (token as username), 50 req / 10 s
+- `08-infigo-api/infigo-api-order.md` + `infigo-api-orderline-item.md` — order pull, status, output, job tickets
+- `08-infigo-api/infigo-api-catalog-v2.md` — product catalog (prefer V2)
+- `08-infigo-api/infigo-api-ssourl.md` / `infigo-api-ssocookie.md` — SSO into a storefront
+- `08-infigo-api/infigo-api-schemas.md` — every request/response model
+- `08-infigo-api/infigo-openapi.yaml` — raw spec for codegen / Postman
+- `01-official-infigo/api-order-line-attributes.md` — known gap: `ProductAttributes` comes back empty
 
 ### Batch / cart multiplication (a recurring trap)
 - `04-megaedit/megaedit-pricing-script-item-properties.md` — Item.IsBatch / NumberOfRecords / BatchTiers + the unit-price-only rule
@@ -119,6 +130,9 @@ grep -l "batch" docs-library/**/*.md
 
 # Find every doc mentioning the cart multiplier
 grep -lri "numberofrecords\|qty.*records\|cart.*multipl" docs-library/
+
+# Which endpoint touches a field / model?
+grep -n "ProductAttributes" docs-library/08-infigo-api/*.md
 
 # Get just the high-relevance docs across all categories
 grep -l 'relevance: "high"\|relevance: high' docs-library/**/*.md
