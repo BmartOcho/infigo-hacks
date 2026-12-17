@@ -58,6 +58,7 @@ Grouped by topic. One-line hook per doc.
 - [Customer CSV Bulk Import](customer-csv-bulk-import.md) — `customers, csv, bulk-import` — Bulk create/update customers via CSV; column headers case-sensitive; Departments and Regions must exist on system first; double-quote in passwords must be escaped (`"test""*2"`).
 - [Product bulk import via Excel](product-excel-bulk-import.md) — `products, excel, bulk-import, categories, static-pdf, stock` — ProductId blank = create, present = update; CategoryIds are numeric; exact `ProductType` strings; StaticPDF imports with no asset, so placeholders can go in before artwork exists.
 - [Restrict categories/products to certain customers (Access Permissions)](access-permissions-restrict-by-department.md) — `access-permissions, acl, departments, visibility` — Configuration > Settings > Access Permission Settings: Enabled + Default Is Allowed = False; grant per Department at Catalogue > Access Permission > Setup. Categories/Products only; content pages untested.
+- [Header dropdown that follows categories automatically](header-automatic-categories-dropdown.md) — `header, navigation, categories` — Header Item - Automatic Categories lists categories with Show on Home Page ticked; hand-built dropdowns go stale.
 - [Import or Reset Customer Budgets with CurrentBudget Column](customer-budget-csv-import.md) — `customers, csv, budgets, ledger` — Add `CurrentBudget` column to customer-import CSV; choose Replace/Add/Ignore at upload time; writes ledger entries.
 
 ## Budgets
