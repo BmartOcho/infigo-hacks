@@ -97,4 +97,4 @@ Support ticket text, for step 4:
     attributes. Using orderline placeholders in reference mapping is "cross-use", which
     Infigo says works but isn't officially supported. See [[connect-printiq-job-reference-data]].
 
-Related: [[product-attributes]], [[connect-printiq-overview]], [[connect-printiq-job-reference-data]], [[connectid-checkout-attribute-mapping]]
+Related: [[product-attributes]], [[connect-printiq-overview]], [[connect-printiq-job-reference-data]], [[connectid-checkout-attribute-mapping]], [[infigo-api-orderline-item]], [[infigo-api-schemas]]
