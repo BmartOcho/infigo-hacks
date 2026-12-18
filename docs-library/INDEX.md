@@ -1,6 +1,6 @@
 # Infigo Docs Library — Master Index
 
-124 harvested docs + a 34-file generated API reference (`08-infigo-api/`) organized by category. Per-folder `_INDEX.md` files have the full list; this file is the entry point with cross-cutting topic pointers and a "start here" shortlist.
+270 harvested docs + a 34-file generated API reference (`08-infigo-api/`) organized by category. Per-folder `_INDEX.md` files have the full list; this file is the entry point with cross-cutting topic pointers and a "start here" shortlist.
 
 See `_FORMAT.md` for the per-doc file format.
 
@@ -8,13 +8,13 @@ See `_FORMAT.md` for the per-doc file format.
 
 | Folder | Docs | Scope |
 |---|---|---|
-| [`01-official-infigo/`](01-official-infigo/_INDEX.md) | 38 | academy.infigo.net, infigo.net, official blog/KB |
+| [`01-official-infigo/`](01-official-infigo/_INDEX.md) | 44 | academy.infigo.net, infigo.net, official blog/KB |
 | [`02-printiq/`](02-printiq/_INDEX.md) | 21 | PrintIQ docs, GetPrice API, IQconnect, Connect: printIQ from the PrintIQ side |
 | [`03-connectid/`](03-connectid/_INDEX.md) | 9 | Connect: printIQ plugin from the Infigo side — kinds handling, mappings, FAQ |
-| [`04-megaedit/`](04-megaedit/_INDEX.md) | 9 | MegaEdit VDP editor — batch CSV, scripts config, Item.* properties |
-| [`05-community/`](05-community/_INDEX.md) | 16 | PrintPlanet, Capterra, GitHub type defs, podcasts, YouTube |
+| [`04-megaedit/`](04-megaedit/_INDEX.md) | 86 | MegaEdit VDP editor — every Academy MegaEdit / dynamic / series / variables / multipart / 3D / Chameleon / media album / custom data article, plus batch CSV, scripts config, Item.* properties |
+| [`05-community/`](05-community/_INDEX.md) | 19 | PrintPlanet, Capterra, GitHub type defs, podcasts, YouTube |
 | [`06-third-party/`](06-third-party/_INDEX.md) | 21 | Partner blogs, trade press, case studies, competitor comparisons |
-| [`07-invent/`](07-invent/_INDEX.md) | 10 | Invent InDesign plugin — install, Setup tab, Variable Logic, exporting, FAQ |
+| [`07-invent/`](07-invent/_INDEX.md) | 70 | Invent InDesign plugin — every Academy Invent / Invent Logic / Invent Series / dynamic Invent article, install, Setup tab, exporting, FAQ |
 | [`08-infigo-api/`](08-infigo-api/_INDEX.md) | 34 | Infigo REST API — generated from the public OpenAPI 3.0 spec: 32 per-area endpoint docs, all 218 schemas, auth/rate limits, raw `infigo-openapi.yaml` |
 
 ## Start here — highest-relevance docs by topic
@@ -56,6 +56,17 @@ See `_FORMAT.md` for the per-doc file format.
 - `02-printiq/printiq-v49-release-notes.md` — GetPrice/AcceptQuote v49 extensions
 - `01-official-infigo/infigo-release-notes-2026-08.md` — Aug 2026: MEX job-ticket templates, Fit-to-Box tracking, promo-code → PrintIQ, import Language/Currency, paged PDF media
 - `01-official-infigo/infigo-release-notes-2026-09.md` — Sep 2026: PrintIQ "Mark artwork as submitted on quote acceptance" (auto-PO), default Connect plugin, custom names on all product types
+
+### MegaEdit feature coverage (what a MEX can do, and where each setting lives)
+- `07-invent/megaedit-crash-course.md` — which features travel inside the MEX vs live only in MegaEdit admin
+- `04-megaedit/megaedit-problem-solvers-getting-started-and-editor-how-tos.md` — dense compendium of editor settings
+- `04-megaedit/megaedit-problem-solvers-canvas-layouts-and-output.md` — canvas, layouts, output
+- `04-megaedit/megaedit-problem-solvers-megascripts-form-builder-and-data.md` — scripts, Dynamic Form Builder, data
+- `05-community/types-for-megaedit-api.md` — the full editor scripting API (field types, properties, events)
+- `05-community/types-for-megascript-api.md` — Megascript API (DynamicProduct read/write/impress)
+- `04-megaedit/multipart-problem-solvers.md` + `an-overview-of-the-multipart-config-page.md` — multipart lives in product XML config
+- `04-megaedit/an-overview-of-3d-preview-configuration.md` — 3D preview (product settings, not MEX)
+- Capability matrix with MEX shapes lives in the private mexgen-agent repo (`CAPABILITIES.md`)
 
 ### Invent (InDesign plugin → MEX → MegaEdit)
 - `07-invent/invent-overview.md` — handoff model + category index
@@ -108,12 +119,12 @@ Notes from the harvest agents on what couldn't be fetched cleanly:
 
 - **Infigo Zendesk** (`infigosoftware.zendesk.com`) — JS-rendered SPA returns empty content via WebFetch. Academy.infigo.net covers most of the same ground.
 - **Invent Scripts / Hardcoded Scripts fields** (Setup → Other in current plugin) — undocumented on Academy. 2023 Setup Tab article is stale. Behaviour must be confirmed empirically or via Infigo support.
-- **GitHub Pages type-def sites** (`infigo-official.github.io`) — returned binary/garbled content. Use NPM install or open URLs in a browser.
+- ~~**GitHub Pages type-def sites**~~ — resolved 2026-12-17: the repos were cloned and documented as `05-community/types-for-*-api.md`.
 - **PrintIQ Zoho desk** (`printiq.zohodesk.com`) — gated. GetPrice/AcceptQuote full request/response schemas not available publicly.
 - **PrintPlanet anonymous fetches** — modern UI returns near-empty HTML. Worth re-scraping with a login.
 - **Reddit** — zero Infigo/MegaEdit/PrintIQ hits across r/printing, r/Printers, r/printshop, r/PrintTech. Demographic lives elsewhere.
 - **Trade press JS-shells** — printweek.com, whattheythink.com, printAction.com, labelsandlabeling.com — content reconstructed from search snippets only.
-- **Infigo Academy** — MegaEdit Crash Course, MegaScripts category root, API Documentation category, Infigo Sync install guides all had fetch issues.
+- **Infigo Academy** — MegaEdit Crash Course now harvested (`07-invent/megaedit-crash-course.md`). Academy MegaEdit/Invent harvest 2026-12-17 (138 articles via curl): 130 notes, 8 gaps where the page holds only Loom/video embeds or no body — 3864 GS1 Barcodes in MegaEdit, 3866 Emulate User Mode, 3670 Chameleon Problem Solvers, 3930 roller banner build, 3932 QR label build, 4005 Invent Preview and Publish, 649 and 1141 webinars. Category `/c/266` (Megascripts) holds no articles, only a pointer to the types-for-megascript site; `/c/69` (Template Builder) lists nothing without login. API Documentation category and Infigo Sync guides still not harvested.
 
 ## Conventions
 
