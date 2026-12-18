@@ -16,6 +16,9 @@ Harvested 2026-05-22.
 | `github-infigo-iframe-demo-app.md` | GitHub | Vue + Node reference impl for embedding the editor via iframe + JS Communicator Library. |
 | `capterra-infigo-reviews-aggregated.md` | Capterra (17 verified reviews) | Most dense pool of admin pain points — JS requirement, two template systems, doc gaps, missing features, MFA email pain, Infigo Designer 32-bit Acrobat wall. |
 | `printiq-aggregate-reviews.md` | Slashdot + SourceForge + Capterra + GetApp | Consistent cross-source signal: PrintIQ front-end strong, back-end support weak, ~85% coverage. Critical for setting integration expectations. |
+| [types-for-megaedit-api.md](types-for-megaedit-api.md) | GitHub (Infigo-Official) | Full MegaEdit editor scripting API by file: FieldType (Image/Text/Path/Custom/Clipart), field props, pages, resources, events (2026-12-17) |
+| [types-for-megascript-api.md](types-for-megascript-api.md) | GitHub (Infigo-Official) | Megascript Run object API by file: DynamicProduct read/write/impress, orders, jobs, custom data; no product/template creation (2026-12-17) |
+| [types-for-pricing-scripts-api.md](types-for-pricing-scripts-api.md) | GitHub (Infigo-Official) | Pricing-script API by file: NumberOfPages/Records, JobId, versions, attributes, file info (2026-12-17) |
 
 ### Medium-signal (context + benchmarks)
 
