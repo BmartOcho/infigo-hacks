@@ -42,6 +42,10 @@ The File element may also have its own option for this; that hasn't been checked
 - Same URL with `openPreviewMode=False` → `attachment` → downloads
 
 ## Caveats
+- **Switching editor types loses the existing description.** If you switch the Full description from one
+  editor type to another (for example to the Content Template editor) and save, the content that was there
+  before is not kept. Copy the description text first, switch, then paste it back in above the button
+  before saving. Seen on several products, 2026-12-28.
 - **The file is public.** `GetFile` returned the PDF to a client that wasn't logged in. Anyone with the
   link can download it, even on a closed storefront. That's fine for marketing pieces, but not for
   anything private.
